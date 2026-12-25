@@ -4,10 +4,18 @@ An interactive, storymap-style [Google Earth Engine](https://earthengine.google.
 
 **Live app:** <https://rociolopeth.users.earthengine.app/view/milne-ice-shelf-2020>
 
-<!-- Add screenshots here once they are in the images/ folder, e.g.:
-![Overview of the region](images/overview.png)
-![Milne Fiord before and after the break-up](images/fjord.png)
--->
+![The app: step 1, regional overview](images/app-overview.jpg)
+
+<table>
+  <tr>
+    <td><img src="images/fjord-2020-06-29.jpg" alt="Milne Fiord, 29 June 2020 (Sentinel-2)"><br><sub>29 June 2020, before the break-up (Sentinel-2, SWIR false colour)</sub></td>
+    <td><img src="images/fjord-2020-08-18.jpg" alt="Milne Fiord, 18 August 2020 (Sentinel-2)"><br><sub>18 August 2020, after the break-up</sub></td>
+  </tr>
+  <tr>
+    <td><img src="images/radar-2020-breakup.jpg" alt="Sentinel-1 change composite, 28 July to 4 August 2020"><br><sub>Sentinel-1 change composite, 28 July to 4 August 2020</sub></td>
+    <td><img src="images/radar-2020-2024.jpg" alt="Sentinel-1 change composite, July 2020 to July 2024"><br><sub>Sentinel-1 change composite, July 2020 to July 2024</sub></td>
+  </tr>
+</table>
 
 ## Background
 
